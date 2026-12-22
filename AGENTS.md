@@ -18,7 +18,7 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 
 ## Splivo rules
 
-- Design docs are in `../docs/`; admin screens are A01–A08 in the Screen-wise Requirements.
+- Design docs are in the backend repo's `docs/` folder (github.com/amrutkarsuraj/splivo-backend); admin screens are A01–A08 in the Screen-wise Requirements.
 - Staff are a separate identity realm from consumers. The proxy and `requireStaff()` only route; every admin API call must be authorized by the backend with server-side roles.
 - Staff can never edit balances, confirm a settlement for a receiver, or see personal entries by default. Privileged actions need a reason and an audit entry.
 - Cache Components are on: read the session inside a `<Suspense>` boundary (see `src/app/(console)/layout.tsx`).

@@ -20,5 +20,5 @@ Sign in with a staff account created by the backend's `npm run staff:create`. Th
 ## Check
 
 ```sh
-npx tsc --noEmit && npm run lint && npm run build   # build output is standalone (deploy/admin.Dockerfile)
+npx tsc --noEmit && npm run lint && npm run build   # build output is standalone (Dockerfile)
 ```

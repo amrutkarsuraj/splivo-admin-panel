@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  // Self-contained server for the Docker image (deploy/admin.Dockerfile).
+  // Self-contained server for the Docker image (Dockerfile).
   output: "standalone",
   cacheComponents: true,
   partialPrefetching: true,
